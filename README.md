@@ -10,7 +10,7 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 
 <!-- LIST:START -->
 
-**11 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-11-28 20:23 UTC
+**12 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-11-29 07:47 UTC
 
 ## Part-Time Internships (1)
 
@@ -18,10 +18,11 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 |---|---|---|---|---|---|---|---|---|
 | Associated Bank | 2027 Corporate Intern - IT Audit  (Year-Round) | Remote | — | Possible | $17–$26.71/hr | Hours unverified, Full-time in summer, Unverified | 2026-11-05 | [Apply](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1) |
 
-## Part-Time Jobs (8)
+## Part-Time Jobs (9)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
+| Bonterra | Cybersecurity Engineer | Remote | — | Possible | — | Hours unverified | 2026-11-25 | [Apply](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Cybersecurity-Engineer_R2026-0463) |
 | Bugcrowd | Application Security Engineer (Part time - Friday to Monday) | Remote | — | Possible | — | Hours unverified | 2026-11-17 | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259) |
 | Centene | Applications Security Engineer II | Remote | — | Possible | — | Check state eligibility, Hours unverified, 4+ yrs exp, Unverified | 2026-11-06 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-TX/Applications-Security-Engineer-II_1674413-1) |
 | Centene | Applications Security Engineer II (SOAR) | Remote | — | Possible | — | Check state eligibility, Hours unverified, 4+ yrs exp, Unverified | 2026-11-04 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Applications-Security-Engineer-II--SOAR-_1672991) |

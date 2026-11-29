@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-28T20:23:39Z",
+ "updated": "2026-11-29T07:47:54Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 800.0,
- "listed": 11,
+ "runtime_seconds": 852.6,
+ "listed": 12,
  "review": 2,
  "by_kind": {
   "Contract / Freelance": 2,
-  "Part-Time Jobs": 8,
+  "Part-Time Jobs": 9,
   "Part-Time Internships": 1
  },
  "by_fit": {
-  "possible": 11,
+  "possible": 12,
   "unknown": 2
  },
  "by_status": {
-  "open": 8,
+  "open": 9,
   "stale": 5
  },
  "lifecycle": {
-  "new": 0,
+  "new": 1,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
@@ -69,19 +69,19 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1664,
-   "partial": 205,
-   "complete": 107
+   "failed": 1751,
+   "complete": 55,
+   "partial": 170
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1664,
-  "facet-missing": 300,
-  "page-failed": 362,
-  "capped": 26,
-  "facet-found": 12,
-  "facet-query-failed": 9,
-  "zero-matches": 3
+  "tenant-unavailable": 1751,
+  "facet-missing": 217,
+  "page-failed": 351,
+  "capped": 16,
+  "facet-found": 8,
+  "facet-query-failed": 4,
+  "zero-matches": 2
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -93,19 +93,19 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 141,
-  "misses": 44,
-  "entries": 1245
+  "hits": 137,
+  "misses": 9,
+  "entries": 1229
  },
  "rejected": {
-  "not-security": 92895,
-  "senior": 74122,
-  "location": 1634,
-  "no-duty-evidence": 232,
-  "full-time": 179,
-  "duties-not-security": 92,
-  "not-part-time": 65,
-  "unchecked-no-description": 33,
+  "not-security": 90136,
+  "senior": 72144,
+  "location": 1544,
+  "no-duty-evidence": 228,
+  "full-time": 173,
+  "duties-not-security": 88,
+  "not-part-time": 66,
+  "unchecked-no-description": 9,
   "full-time-contract": 5,
   "hours-over-limit": 3,
   "florida-ineligible": 1,
