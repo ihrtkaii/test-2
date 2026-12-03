@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-02T02:58:21Z",
+ "updated": "2026-12-03T07:45:28Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 877.7,
- "listed": 12,
+ "runtime_seconds": 782.5,
+ "listed": 11,
  "review": 2,
  "by_kind": {
   "Contract / Freelance": 2,
-  "Part-Time Jobs": 9,
+  "Part-Time Jobs": 8,
   "Part-Time Internships": 1
  },
  "by_fit": {
-  "possible": 12,
+  "possible": 11,
   "unknown": 2
  },
  "by_status": {
   "open": 9,
-  "stale": 5
+  "stale": 4
  },
  "lifecycle": {
   "new": 0,
@@ -26,19 +26,19 @@
   "closed": 0,
   "stale": 0,
   "filtered": 0,
-  "archived_count": 0
+  "archived_count": 2
  },
  "boards": {
   "ashby": {
-   "complete": 843,
-   "failed": 93
+   "complete": 848,
+   "failed": 94
   },
   "breezy": {
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1158,
-   "failed": 77
+   "complete": 1161,
+   "failed": 78
   },
   "jobicy": {
    "partial": 1
@@ -63,25 +63,24 @@
   },
   "smartrecruiters": {
    "complete": 305,
-   "partial": 17
+   "partial": 18
   },
   "usajobs": {
    "failed": 1
   },
   "workday": {
-   "partial": 287,
-   "failed": 1559,
-   "complete": 130
+   "partial": 174,
+   "failed": 1761,
+   "complete": 49
   }
  },
  "workday_outcomes": {
-  "facet-missing": 404,
-  "page-failed": 503,
-  "tenant-unavailable": 1559,
-  "capped": 36,
-  "facet-found": 13,
-  "facet-query-failed": 8,
-  "zero-matches": 3
+  "facet-missing": 218,
+  "page-failed": 363,
+  "tenant-unavailable": 1761,
+  "capped": 16,
+  "facet-found": 5,
+  "facet-query-failed": 6
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -93,19 +92,19 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 131,
-  "misses": 61,
-  "entries": 1211
+  "hits": 125,
+  "misses": 34,
+  "entries": 1209
  },
  "rejected": {
-  "not-security": 94820,
-  "senior": 75250,
-  "location": 1717,
-  "no-duty-evidence": 251,
+  "not-security": 89458,
+  "senior": 72023,
+  "location": 1581,
+  "no-duty-evidence": 224,
   "full-time": 171,
-  "duties-not-security": 92,
-  "not-part-time": 71,
-  "unchecked-no-description": 32,
+  "duties-not-security": 84,
+  "not-part-time": 70,
+  "unchecked-no-description": 23,
   "full-time-contract": 4,
   "hours-over-limit": 3,
   "florida-ineligible": 1
