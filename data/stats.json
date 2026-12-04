@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T08:13:07Z",
+ "updated": "2026-12-04T21:09:21Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 876.6,
+ "runtime_seconds": 882.1,
  "listed": 12,
  "review": 2,
  "by_kind": {
@@ -21,7 +21,7 @@
   "stale": 4
  },
  "lifecycle": {
-  "new": 1,
+  "new": 0,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
@@ -31,7 +31,7 @@
  },
  "boards": {
   "ashby": {
-   "complete": 851,
+   "complete": 853,
    "failed": 95
   },
   "breezy": {
@@ -39,13 +39,13 @@
   },
   "greenhouse": {
    "complete": 1163,
-   "failed": 79
+   "failed": 80
   },
   "jobicy": {
    "partial": 1
   },
   "lever": {
-   "complete": 405,
+   "complete": 407,
    "failed": 51
   },
   "recruitee": {
@@ -70,18 +70,18 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1745,
-   "complete": 52,
-   "partial": 192
+   "failed": 1703,
+   "partial": 226,
+   "complete": 62
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1745,
-  "facet-missing": 238,
-  "facet-found": 6,
-  "page-failed": 428,
-  "capped": 16,
-  "facet-query-failed": 8,
+  "tenant-unavailable": 1703,
+  "facet-missing": 275,
+  "page-failed": 445,
+  "facet-found": 13,
+  "capped": 26,
+  "facet-query-failed": 15,
   "zero-matches": 1
  },
  "error_samples": {
@@ -94,20 +94,20 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 106,
-  "misses": 20,
-  "entries": 1176
+  "hits": 116,
+  "misses": 32,
+  "entries": 1134
  },
  "rejected": {
-  "not-security": 89994,
-  "senior": 71816,
-  "location": 1568,
-  "no-duty-evidence": 215,
-  "full-time": 157,
-  "duties-not-security": 88,
-  "not-part-time": 71,
-  "full-time-contract": 7,
-  "unchecked-no-description": 6,
+  "not-security": 91405,
+  "senior": 72802,
+  "location": 1645,
+  "no-duty-evidence": 221,
+  "full-time": 159,
+  "duties-not-security": 91,
+  "not-part-time": 72,
+  "unchecked-no-description": 24,
+  "full-time-contract": 6,
   "hours-over-limit": 3,
   "florida-ineligible": 1
  },
