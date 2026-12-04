@@ -1,50 +1,51 @@
 {
- "updated": "2026-12-03T07:45:28Z",
+ "updated": "2026-12-04T08:13:07Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 782.5,
- "listed": 11,
+ "runtime_seconds": 876.6,
+ "listed": 12,
  "review": 2,
  "by_kind": {
+  "Part-Time Jobs": 9,
   "Contract / Freelance": 2,
-  "Part-Time Jobs": 8,
   "Part-Time Internships": 1
  },
  "by_fit": {
+  "confirmed": 1,
   "possible": 11,
   "unknown": 2
  },
  "by_status": {
-  "open": 9,
+  "open": 10,
   "stale": 4
  },
  "lifecycle": {
-  "new": 0,
+  "new": 1,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
   "stale": 0,
   "filtered": 0,
-  "archived_count": 2
+  "archived_count": 0
  },
  "boards": {
   "ashby": {
-   "complete": 848,
-   "failed": 94
+   "complete": 851,
+   "failed": 95
   },
   "breezy": {
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1161,
-   "failed": 78
+   "complete": 1163,
+   "failed": 79
   },
   "jobicy": {
    "partial": 1
   },
   "lever": {
-   "complete": 404,
+   "complete": 405,
    "failed": 51
   },
   "recruitee": {
@@ -58,7 +59,7 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 190,
+   "complete": 191,
    "failed": 8
   },
   "smartrecruiters": {
@@ -69,18 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "partial": 174,
-   "failed": 1761,
-   "complete": 49
+   "failed": 1745,
+   "complete": 52,
+   "partial": 192
   }
  },
  "workday_outcomes": {
-  "facet-missing": 218,
-  "page-failed": 363,
-  "tenant-unavailable": 1761,
+  "tenant-unavailable": 1745,
+  "facet-missing": 238,
+  "facet-found": 6,
+  "page-failed": 428,
   "capped": 16,
-  "facet-found": 5,
-  "facet-query-failed": 6
+  "facet-query-failed": 8,
+  "zero-matches": 1
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -92,20 +94,20 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 125,
-  "misses": 34,
-  "entries": 1209
+  "hits": 106,
+  "misses": 20,
+  "entries": 1176
  },
  "rejected": {
-  "not-security": 89458,
-  "senior": 72023,
-  "location": 1581,
-  "no-duty-evidence": 224,
-  "full-time": 171,
-  "duties-not-security": 84,
-  "not-part-time": 70,
-  "unchecked-no-description": 23,
-  "full-time-contract": 4,
+  "not-security": 89994,
+  "senior": 71816,
+  "location": 1568,
+  "no-duty-evidence": 215,
+  "full-time": 157,
+  "duties-not-security": 88,
+  "not-part-time": 71,
+  "full-time-contract": 7,
+  "unchecked-no-description": 6,
   "hours-over-limit": 3,
   "florida-ineligible": 1
  },
