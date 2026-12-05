@@ -10,7 +10,7 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 
 <!-- LIST:START -->
 
-**12 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-04 21:09 UTC
+**11 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-05 08:05 UTC
 
 ## Part-Time Internships (1)
 
@@ -18,7 +18,7 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 |---|---|---|---|---|---|---|---|---|
 | Associated Bank | 2027 Corporate Intern - IT Audit  (Year-Round) | Remote | — | Possible | $17–$26.71/hr | Hours unverified, Full-time in summer, Unverified | 2026-11-05 | [Apply](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1) |
 
-## Part-Time Jobs (9)
+## Part-Time Jobs (8)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -26,7 +26,6 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 | Bonterra | Cybersecurity Engineer | Remote | — | Possible | — | Hours unverified | 2026-11-25 | [Apply](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Cybersecurity-Engineer_R2026-0463) |
 | Bugcrowd | Application Security Engineer (Part time - Friday to Monday) | Remote | — | Possible | — | Hours unverified | 2026-11-17 | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259) |
 | Centene | Applications Security Engineer II | Remote | — | Possible | — | Check state eligibility, Hours unverified, 4+ yrs exp, Unverified | 2026-11-06 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-TX/Applications-Security-Engineer-II_1674413-1) |
-| Centene | Applications Security Engineer II (SOAR) | Remote | — | Possible | — | Check state eligibility, Hours unverified, 4+ yrs exp, Unverified | 2026-11-04 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Applications-Security-Engineer-II--SOAR-_1672991) |
 | SOSi | Security & Compliance Administrator | Remote | — | Possible | — | Security duties, broad title, Hours unverified, Clearance | 2026-09-17 | [Apply](https://jobs.smartrecruiters.com/SOSi1/3743990015353557) |
 | SOSi | Cloud Security Engineer | Remote | — | Possible | — | Hours unverified, Clearance | 2026-02-11 | [Apply](https://jobs.smartrecruiters.com/SOSi1/3743990011641106) |
 | Cobalt | Cobalt Core Pentester - US Remote-Only | Remote | — | Possible | — | Hours unverified | 2021-11-10 | [Apply](https://job-boards.greenhouse.io/cobaltio/jobs/5688200002) |

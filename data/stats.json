@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-04T21:09:21Z",
+ "updated": "2026-12-05T08:05:40Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 882.1,
- "listed": 12,
+ "runtime_seconds": 678.3,
+ "listed": 11,
  "review": 2,
  "by_kind": {
-  "Part-Time Jobs": 9,
+  "Part-Time Jobs": 8,
   "Contract / Freelance": 2,
   "Part-Time Internships": 1
  },
  "by_fit": {
   "confirmed": 1,
-  "possible": 11,
+  "possible": 10,
   "unknown": 2
  },
  "by_status": {
   "open": 10,
-  "stale": 4
+  "stale": 3
  },
  "lifecycle": {
   "new": 0,
@@ -27,7 +27,7 @@
   "closed": 0,
   "stale": 0,
   "filtered": 0,
-  "archived_count": 0
+  "archived_count": 1
  },
  "boards": {
   "ashby": {
@@ -38,8 +38,8 @@
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1163,
-   "failed": 80
+   "complete": 1162,
+   "failed": 81
   },
   "jobicy": {
    "partial": 1
@@ -70,19 +70,18 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1703,
-   "partial": 226,
-   "complete": 62
+   "failed": 1781,
+   "partial": 59,
+   "complete": 151
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1703,
-  "facet-missing": 275,
-  "page-failed": 445,
-  "facet-found": 13,
-  "capped": 26,
-  "facet-query-failed": 15,
-  "zero-matches": 1
+  "tenant-unavailable": 1781,
+  "facet-missing": 204,
+  "capped": 59,
+  "page-failed": 26,
+  "zero-matches": 4,
+  "facet-found": 6
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,21 +93,21 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 116,
-  "misses": 32,
-  "entries": 1134
+  "hits": 117,
+  "misses": 29,
+  "entries": 1132
  },
  "rejected": {
-  "not-security": 91405,
-  "senior": 72802,
-  "location": 1645,
-  "no-duty-evidence": 221,
-  "full-time": 159,
-  "duties-not-security": 91,
-  "not-part-time": 72,
-  "unchecked-no-description": 24,
+  "not-security": 94506,
+  "senior": 74793,
+  "location": 1616,
+  "no-duty-evidence": 218,
+  "full-time": 165,
+  "duties-not-security": 94,
+  "not-part-time": 70,
   "full-time-contract": 6,
   "hours-over-limit": 3,
+  "unchecked-no-description": 2,
   "florida-ineligible": 1
  },
  "alerts": {
