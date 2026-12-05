@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T08:05:40Z",
+ "updated": "2026-12-05T20:48:25Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 678.3,
+ "runtime_seconds": 853.3,
  "listed": 11,
  "review": 2,
  "by_kind": {
@@ -27,18 +27,18 @@
   "closed": 0,
   "stale": 0,
   "filtered": 0,
-  "archived_count": 1
+  "archived_count": 0
  },
  "boards": {
   "ashby": {
-   "complete": 853,
-   "failed": 95
+   "complete": 856,
+   "failed": 96
   },
   "breezy": {
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1162,
+   "complete": 1166,
    "failed": 81
   },
   "jobicy": {
@@ -70,44 +70,45 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1781,
-   "partial": 59,
-   "complete": 151
+   "partial": 242,
+   "failed": 1564,
+   "complete": 188
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1781,
-  "facet-missing": 204,
-  "capped": 59,
-  "page-failed": 26,
-  "zero-matches": 4,
-  "facet-found": 6
+  "facet-missing": 413,
+  "page-failed": 407,
+  "tenant-unavailable": 1564,
+  "capped": 73,
+  "facet-found": 17,
+  "facet-query-failed": 15,
+  "zero-matches": 6
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
   "recruitee": "HTTPStatusError: Client error '404 Not Found' for url 'https://1x.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
   "workday": "tenant-unavailable: HTTPStatusError",
+  "ashby": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc",
   "rippling": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/acretrader-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web",
-  "ashby": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/aditude?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d",
   "lever": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/aofl?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 117,
-  "misses": 29,
-  "entries": 1132
+  "hits": 154,
+  "misses": 32,
+  "entries": 1114
  },
  "rejected": {
-  "not-security": 94506,
-  "senior": 74793,
-  "location": 1616,
-  "no-duty-evidence": 218,
+  "not-security": 97233,
+  "senior": 77071,
+  "location": 1774,
+  "no-duty-evidence": 252,
   "full-time": 165,
-  "duties-not-security": 94,
-  "not-part-time": 70,
-  "full-time-contract": 6,
+  "duties-not-security": 101,
+  "not-part-time": 71,
+  "unchecked-no-description": 21,
+  "full-time-contract": 7,
   "hours-over-limit": 3,
-  "unchecked-no-description": 2,
   "florida-ineligible": 1
  },
  "alerts": {
