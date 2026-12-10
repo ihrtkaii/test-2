@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-10T03:23:29Z",
+ "updated": "2026-12-10T23:07:55Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 734.1,
+ "runtime_seconds": 854.0,
  "listed": 11,
  "review": 2,
  "by_kind": {
-  "Part-Time Jobs": 8,
-  "Contract / Freelance": 2,
-  "Part-Time Internships": 1
+  "Part-Time Internships": 2,
+  "Part-Time Jobs": 7,
+  "Contract / Freelance": 2
  },
  "by_fit": {
-  "confirmed": 1,
   "possible": 10,
+  "confirmed": 1,
   "unknown": 2
  },
  "by_status": {
-  "open": 9,
-  "stale": 4
+  "open": 10,
+  "stale": 3
  },
  "lifecycle": {
-  "new": 0,
+  "new": 1,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
   "stale": 0,
-  "filtered": 0,
+  "filtered": 1,
   "archived_count": 0
  },
  "boards": {
   "ashby": {
-   "complete": 862,
-   "failed": 97
+   "complete": 861,
+   "failed": 98
   },
   "breezy": {
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1169,
-   "failed": 86
+   "complete": 1168,
+   "failed": 87
   },
   "jobicy": {
    "partial": 1
   },
   "lever": {
-   "complete": 408,
-   "failed": 51
+   "complete": 407,
+   "failed": 52
   },
   "recruitee": {
    "failed": 2,
@@ -59,8 +59,8 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 192,
-   "failed": 8
+   "complete": 191,
+   "failed": 9
   },
   "smartrecruiters": {
    "complete": 305,
@@ -70,45 +70,46 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1685,
-   "partial": 162,
-   "complete": 153
+   "failed": 1497,
+   "partial": 306,
+   "complete": 197
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1685,
-  "facet-missing": 303,
-  "capped": 65,
-  "facet-found": 12,
-  "facet-query-failed": 8,
-  "page-failed": 260,
+  "tenant-unavailable": 1497,
+  "facet-missing": 482,
+  "page-failed": 522,
+  "capped": 81,
+  "facet-found": 21,
+  "facet-query-failed": 18,
   "zero-matches": 6
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
   "recruitee": "HTTPStatusError: Client error '404 Not Found' for url 'https://1x.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
   "workday": "tenant-unavailable: HTTPStatusError",
+  "lever": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/3pillarglobal?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40",
   "ashby": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc",
   "rippling": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/acretrader-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web",
-  "lever": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/aofl?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 139,
-  "misses": 20,
-  "entries": 1063
+  "hits": 144,
+  "misses": 55,
+  "entries": 1062
  },
  "rejected": {
-  "not-security": 94683,
-  "senior": 75082,
-  "location": 1614,
-  "no-duty-evidence": 228,
-  "full-time": 171,
-  "duties-not-security": 96,
+  "not-security": 97890,
+  "senior": 77228,
+  "location": 1707,
+  "no-duty-evidence": 257,
+  "full-time": 174,
+  "duties-not-security": 98,
   "not-part-time": 72,
-  "unchecked-no-description": 9,
-  "full-time-contract": 6,
+  "unchecked-no-description": 31,
+  "full-time-contract": 7,
   "hours-over-limit": 3,
+  "summer-only": 1,
   "florida-ineligible": 1
  },
  "alerts": {

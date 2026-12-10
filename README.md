@@ -10,20 +10,20 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 
 <!-- LIST:START -->
 
-**11 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-10 03:23 UTC
+**11 roles on the list**, plus 2 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-10 23:07 UTC
 
-## Part-Time Internships (1)
+## Part-Time Internships (2)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
+| CCC Intelligent Solutions | Security Intern Spring 2027 | Remote | — | Possible | — | Check state eligibility, Hours unverified | 2026-12-04 | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064) |
 | Associated Bank | 2027 Corporate Intern - IT Audit  (Year-Round) | Remote | — | Possible | $17–$26.71/hr | Hours unverified, Full-time in summer, Unverified | 2026-11-05 | [Apply](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1) |
 
-## Part-Time Jobs (8)
+## Part-Time Jobs (7)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
 | Atomic Invest (AtomicVest) | Fractional Compliance Analyst | Remote | 15–20/wk | Confirmed | — | 4+ yrs exp | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/atomic-invest/fe79efb8-27f4-468b-8e31-1e9de17e8234) |
-| Bonterra | Cybersecurity Engineer | Remote | — | Possible | — | Hours unverified, Unverified | 2026-11-25 | [Apply](https://bonterra.wd1.myworkdayjobs.com/bonterratech/job/Remote-United-States/Cybersecurity-Engineer_R2026-0463) |
 | Bugcrowd | Application Security Engineer (Part time - Friday to Monday) | Remote | — | Possible | — | Hours unverified | 2026-11-17 | [Apply](https://boards.greenhouse.io/bugcrowd/jobs/8396259?gh_jid=8396259) |
 | Centene | Applications Security Engineer II | Remote | — | Possible | — | Check state eligibility, Hours unverified, 4+ yrs exp, Unverified | 2026-11-06 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-TX/Applications-Security-Engineer-II_1674413-1) |
 | SOSi | Security & Compliance Administrator | Remote | — | Possible | — | Security duties, broad title, Hours unverified, Clearance | 2026-09-17 | [Apply](https://jobs.smartrecruiters.com/SOSi1/3743990015353557) |
