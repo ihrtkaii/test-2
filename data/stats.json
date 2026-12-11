@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T23:07:55Z",
+ "updated": "2026-12-11T15:27:15Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 854.0,
+ "runtime_seconds": 797.7,
  "listed": 11,
  "review": 2,
  "by_kind": {
@@ -21,32 +21,32 @@
   "stale": 3
  },
  "lifecycle": {
-  "new": 1,
+  "new": 0,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
   "stale": 0,
-  "filtered": 1,
+  "filtered": 0,
   "archived_count": 0
  },
  "boards": {
   "ashby": {
-   "complete": 861,
+   "complete": 868,
    "failed": 98
   },
   "breezy": {
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1168,
+   "complete": 1169,
    "failed": 87
   },
   "jobicy": {
    "partial": 1
   },
   "lever": {
-   "complete": 407,
-   "failed": 52
+   "complete": 409,
+   "failed": 53
   },
   "recruitee": {
    "failed": 2,
@@ -70,19 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1497,
-   "partial": 306,
-   "complete": 197
+   "failed": 1636,
+   "partial": 204,
+   "complete": 160
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1497,
-  "facet-missing": 482,
-  "page-failed": 522,
-  "capped": 81,
-  "facet-found": 21,
-  "facet-query-failed": 18,
-  "zero-matches": 6
+  "tenant-unavailable": 1636,
+  "facet-missing": 352,
+  "capped": 66,
+  "page-failed": 342,
+  "facet-found": 12,
+  "facet-query-failed": 8,
+  "zero-matches": 5
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,20 +94,20 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 144,
-  "misses": 55,
-  "entries": 1062
+  "hits": 150,
+  "misses": 23,
+  "entries": 1019
  },
  "rejected": {
-  "not-security": 97890,
-  "senior": 77228,
-  "location": 1707,
-  "no-duty-evidence": 257,
-  "full-time": 174,
+  "not-security": 95266,
+  "senior": 75564,
+  "location": 1680,
+  "no-duty-evidence": 235,
+  "full-time": 173,
   "duties-not-security": 98,
   "not-part-time": 72,
-  "unchecked-no-description": 31,
-  "full-time-contract": 7,
+  "unchecked-no-description": 10,
+  "full-time-contract": 8,
   "hours-over-limit": 3,
   "summer-only": 1,
   "florida-ineligible": 1
