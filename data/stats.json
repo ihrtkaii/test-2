@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T15:27:15Z",
+ "updated": "2026-12-12T09:51:32Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 797.7,
+ "runtime_seconds": 709.8,
  "listed": 11,
  "review": 2,
  "by_kind": {
@@ -38,7 +38,7 @@
    "complete": 20
   },
   "greenhouse": {
-   "complete": 1169,
+   "complete": 1171,
    "failed": 87
   },
   "jobicy": {
@@ -50,7 +50,7 @@
   },
   "recruitee": {
    "failed": 2,
-   "complete": 6
+   "complete": 7
   },
   "remoteok": {
    "partial": 1
@@ -70,46 +70,45 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1636,
-   "partial": 204,
-   "complete": 160
+   "failed": 1690,
+   "partial": 146,
+   "complete": 169
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1636,
-  "facet-missing": 352,
-  "capped": 66,
-  "page-failed": 342,
+  "tenant-unavailable": 1690,
+  "facet-missing": 303,
+  "capped": 64,
+  "page-failed": 223,
+  "zero-matches": 6,
   "facet-found": 12,
-  "facet-query-failed": 8,
-  "zero-matches": 5
+  "facet-query-failed": 6
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
   "recruitee": "HTTPStatusError: Client error '404 Not Found' for url 'https://1x.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-  "workday": "tenant-unavailable: HTTPStatusError",
+  "workday": "tenant-unavailable: JSONDecodeError",
   "lever": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/3pillarglobal?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40",
   "ashby": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc",
   "rippling": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/acretrader-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web",
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 150,
-  "misses": 23,
-  "entries": 1019
+  "hits": 121,
+  "misses": 50,
+  "entries": 1013
  },
  "rejected": {
-  "not-security": 95266,
-  "senior": 75564,
-  "location": 1680,
-  "no-duty-evidence": 235,
-  "full-time": 173,
+  "not-security": 94736,
+  "senior": 75633,
+  "location": 1695,
+  "no-duty-evidence": 228,
+  "full-time": 170,
   "duties-not-security": 98,
-  "not-part-time": 72,
-  "unchecked-no-description": 10,
+  "not-part-time": 70,
+  "unchecked-no-description": 16,
   "full-time-contract": 8,
   "hours-over-limit": 3,
-  "summer-only": 1,
   "florida-ineligible": 1
  },
  "alerts": {
