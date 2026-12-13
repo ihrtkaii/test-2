@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T09:51:32Z",
+ "updated": "2026-12-13T04:46:05Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 709.8,
+ "runtime_seconds": 821.0,
  "listed": 11,
  "review": 2,
  "by_kind": {
@@ -70,45 +70,46 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1690,
-   "partial": 146,
-   "complete": 169
+   "failed": 1503,
+   "partial": 271,
+   "complete": 232
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1690,
-  "facet-missing": 303,
-  "capped": 64,
-  "page-failed": 223,
-  "zero-matches": 6,
-  "facet-found": 12,
-  "facet-query-failed": 6
+  "tenant-unavailable": 1503,
+  "facet-missing": 478,
+  "page-failed": 418,
+  "capped": 90,
+  "facet-found": 25,
+  "zero-matches": 9,
+  "facet-query-failed": 14
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
   "recruitee": "HTTPStatusError: Client error '404 Not Found' for url 'https://1x.recruitee.com/api/offers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
-  "workday": "tenant-unavailable: JSONDecodeError",
+  "workday": "tenant-unavailable: HTTPStatusError",
   "lever": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/3pillarglobal?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40",
   "ashby": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc",
   "rippling": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/acretrader-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web",
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 121,
-  "misses": 50,
-  "entries": 1013
+  "hits": 155,
+  "misses": 39,
+  "entries": 967
  },
  "rejected": {
-  "not-security": 94736,
-  "senior": 75633,
-  "location": 1695,
-  "no-duty-evidence": 228,
-  "full-time": 170,
-  "duties-not-security": 98,
-  "not-part-time": 70,
-  "unchecked-no-description": 16,
+  "not-security": 99388,
+  "senior": 78013,
+  "location": 1720,
+  "no-duty-evidence": 266,
+  "full-time": 171,
+  "duties-not-security": 101,
+  "not-part-time": 71,
+  "unchecked-no-description": 31,
   "full-time-contract": 8,
   "hours-over-limit": 3,
+  "summer-only": 1,
   "florida-ineligible": 1
  },
  "alerts": {
