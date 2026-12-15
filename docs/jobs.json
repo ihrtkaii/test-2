@@ -1,112 +1,117 @@
 {
- "updated": "2026-12-14T14:31:48Z",
+ "updated": "2026-12-15T14:13:27Z",
  "jobs": [
   {
-   "id": "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
-   "source": "workday",
-   "company": "CCC Intelligent Solutions",
-   "title": "Security Intern Spring 2027",
-   "location": "Chicago (Green St), IL",
-   "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
-   "board": "workday:cccis:broadbean_external",
-   "posted_at": "2026-12-04",
+   "id": "smartrecruiters:SOSi1:3743990017426856",
+   "source": "smartrecruiters",
+   "company": "SOSi",
+   "title": "Security & Compliance Administrator",
+   "location": "Remote, Remote, United States",
+   "url": "https://jobs.smartrecruiters.com/SOSi1/3743990017426856",
+   "board": "smartrecruiters:SOSi1",
+   "posted_at": "2026-12-14T16:27:22.024Z",
    "employment_type": "part-time",
-   "remote": true,
+   "remote": null,
    "hybrid": null,
-   "salary": "$20\u2013$43/hr",
-   "requisition_id": "0015064",
+   "salary": null,
+   "requisition_id": "REF1325O",
    "hiring_paths": null,
    "queue": "listed",
-   "kind": "Part-Time Internships",
-   "category": "SOC / Detection",
-   "schedule_fit": "confirmed",
-   "hours_min": 20,
-   "hours_max": 20,
-   "hours": "20/wk",
+   "kind": "Part-Time Jobs",
+   "category": "GRC / Risk",
+   "schedule_fit": "possible",
+   "hours_min": null,
+   "hours_max": null,
+   "hours": null,
    "summer_commitment": false,
    "work_mode": "remote",
-   "florida_eligibility": "unknown",
+   "florida_eligibility": "likely",
    "where": "Remote",
    "priority": false,
    "flags": [
-    "Check state eligibility"
+    "Security duties, broad title",
+    "Hours unverified",
+    "Clearance"
    ],
    "evidence": {
-    "location": "location: Chicago (Green St), IL",
-    "hours": "Part-time schedule of approximately 20 hours per week for a 12-week internship cycle."
+    "duties": "siem, vulnerability, incident, access review, risk assessment, frameworks, controls, network defense, monitoring, encryption, policy",
+    "location": "location: Remote, Remote, United States",
+    "schedule": "source lists part-time",
+    "clearance": "Active in scope secret clearance."
    },
-   "key": "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
-   "first_seen": "2026-12-10T23:07:55Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "key": "smartrecruiters:SOSi1:3743990015353557",
+   "first_seen": "2026-10-21T14:00:41Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
    "source_job_ids": [
-    "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064"
+    "smartrecruiters:SOSi1:3743990015353557",
+    "smartrecruiters:SOSi1:3743990017426856"
    ],
    "boards": [
-    "workday:cccis:broadbean_external"
+    "smartrecruiters:SOSi1"
    ],
    "alternate_sources": [],
-   "primary_source": "workday",
+   "primary_source": "smartrecruiters",
    "display_flags": [
-    "Check state eligibility"
+    "Security duties, broad title",
+    "Hours unverified",
+    "Clearance"
    ]
   },
   {
    "alternate_sources": [],
-   "board": "ashby:atomic-invest",
+   "board": "workday:cccis:broadbean_external",
    "boards": [
-    "ashby:atomic-invest"
+    "workday:cccis:broadbean_external"
    ],
-   "category": "GRC / Risk",
-   "company": "Atomic Invest (AtomicVest)",
-   "employment_type": "full-time",
+   "category": "SOC / Detection",
+   "company": "CCC Intelligent Solutions",
+   "employment_type": "part-time",
    "evidence": {
-    "experience": "- 2\u20134 years of experience in a compliance role at a FINRA member broker-dealer or registered investment adviser.",
-    "hours": "We're looking for a fractional Compliance Analyst to support Atomic's Compliance team on a part-time basis (approximately 15\u201320 hours per week).",
-    "location": "location: United States"
+    "hours": "Part-time schedule of approximately 20 hours per week for a 12-week internship cycle.",
+    "location": "location: Chicago (Green St), IL"
    },
-   "first_seen": "2026-12-04T08:13:07Z",
+   "first_seen": "2026-12-10T23:07:55Z",
    "flags": [
-    "4+ yrs exp"
+    "Check state eligibility"
    ],
-   "florida_eligibility": "likely",
+   "florida_eligibility": "unknown",
    "hiring_paths": null,
-   "hours": "15\u201320/wk",
+   "hours": "20/wk",
    "hours_max": 20,
-   "hours_min": 15,
+   "hours_min": 20,
    "hybrid": null,
-   "id": "ashby:atomic-invest:fe79efb8-27f4-468b-8e31-1e9de17e8234",
-   "key": "ashby:atomic-invest:fe79efb8-27f4-468b-8e31-1e9de17e8234",
-   "kind": "Part-Time Jobs",
+   "id": "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
+   "key": "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
+   "kind": "Part-Time Internships",
    "last_checked": "2026-12-14T14:31:48Z",
-   "last_seen": "2026-12-13T21:58:24Z",
-   "location": "United States",
-   "missing_scans": 1,
-   "missing_since": "2026-12-14T14:31:48Z",
-   "posted_at": "2026-12-03T15:43:24.596+00:00",
-   "primary_source": "ashby",
+   "last_seen": "2026-12-14T14:31:48Z",
+   "location": "Chicago (Green St), IL",
+   "missing_scans": 0,
+   "missing_since": null,
+   "posted_at": "2026-12-04",
+   "primary_source": "workday",
    "priority": false,
    "queue": "listed",
    "remote": true,
-   "requisition_id": null,
-   "salary": null,
+   "requisition_id": "0015064",
+   "salary": "$20\u2013$43/hr",
    "schedule_fit": "confirmed",
-   "source": "ashby",
+   "source": "workday",
    "source_job_ids": [
-    "ashby:atomic-invest:fe79efb8-27f4-468b-8e31-1e9de17e8234"
+    "workday:cccis:/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064"
    ],
-   "status": "missing",
+   "status": "open",
    "summer_commitment": false,
-   "title": "Fractional Compliance Analyst",
-   "url": "https://jobs.ashbyhq.com/atomic-invest/fe79efb8-27f4-468b-8e31-1e9de17e8234",
+   "title": "Security Intern Spring 2027",
+   "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064",
    "where": "Remote",
    "work_mode": "remote",
    "display_flags": [
-    "4+ yrs exp",
-    "May be closed"
+    "Check state eligibility"
    ]
   },
   {
@@ -145,8 +150,8 @@
    },
    "key": "lever:fireworkhq:214a7d93-1881-469b-bc94-b9a5be1bb670",
    "first_seen": "2026-11-25T08:55:32Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -198,8 +203,8 @@
    },
    "key": "greenhouse:bugcrowd:8396259",
    "first_seen": "2026-11-17T21:12:46Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -382,7 +387,7 @@
    "source_job_ids": [
     "workday:associatedbank:/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1"
    ],
-   "status": "missing",
+   "status": "stale",
    "summer_commitment": true,
    "title": "2027 Corporate Intern - IT Audit  (Year-Round)",
    "url": "https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1",
@@ -391,7 +396,7 @@
    "display_flags": [
     "Hours unverified",
     "Full-time in summer",
-    "May be closed"
+    "Unverified"
    ]
   },
   {
@@ -428,8 +433,8 @@
    },
    "key": "lever:ion:541086b5-9de1-4f65-8038-f9690100b442",
    "first_seen": "2026-11-04T19:59:59Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -442,65 +447,6 @@
    "alternate_sources": [],
    "primary_source": "lever",
    "display_flags": []
-  },
-  {
-   "id": "smartrecruiters:SOSi1:3743990015353557",
-   "source": "smartrecruiters",
-   "company": "SOSi",
-   "title": "Security & Compliance Administrator",
-   "location": "Remote, Remote, United States",
-   "url": "https://jobs.smartrecruiters.com/SOSi1/3743990015353557",
-   "board": "smartrecruiters:SOSi1",
-   "posted_at": "2026-09-17T19:12:15.599Z",
-   "employment_type": "part-time",
-   "remote": null,
-   "hybrid": null,
-   "salary": null,
-   "requisition_id": "REF1325O",
-   "hiring_paths": null,
-   "queue": "listed",
-   "kind": "Part-Time Jobs",
-   "category": "GRC / Risk",
-   "schedule_fit": "possible",
-   "hours_min": null,
-   "hours_max": null,
-   "hours": null,
-   "summer_commitment": false,
-   "work_mode": "remote",
-   "florida_eligibility": "likely",
-   "where": "Remote",
-   "priority": false,
-   "flags": [
-    "Security duties, broad title",
-    "Hours unverified",
-    "Clearance"
-   ],
-   "evidence": {
-    "duties": "siem, vulnerability, incident, access review, risk assessment, frameworks, controls, network defense, monitoring, encryption, policy",
-    "location": "location: Remote, Remote, United States",
-    "schedule": "source lists part-time",
-    "clearance": "Active in scope secret clearance."
-   },
-   "key": "smartrecruiters:SOSi1:3743990015353557",
-   "first_seen": "2026-10-21T14:00:41Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
-   "status": "open",
-   "missing_since": null,
-   "missing_scans": 0,
-   "source_job_ids": [
-    "smartrecruiters:SOSi1:3743990015353557"
-   ],
-   "boards": [
-    "smartrecruiters:SOSi1"
-   ],
-   "alternate_sources": [],
-   "primary_source": "smartrecruiters",
-   "display_flags": [
-    "Security duties, broad title",
-    "Hours unverified",
-    "Clearance"
-   ]
   },
   {
    "id": "ashby:handshake:7f607c0b-291d-4c17-9897-6d8c5d35eb00",
@@ -538,8 +484,8 @@
    },
    "key": "ashby:handshake:7f607c0b-291d-4c17-9897-6d8c5d35eb00",
    "first_seen": "2026-10-21T14:00:41Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -593,8 +539,8 @@
    },
    "key": "smartrecruiters:SOSi1:3743990011641106",
    "first_seen": "2026-10-21T14:00:41Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -647,8 +593,8 @@
    },
    "key": "greenhouse:cobaltio:5688200002",
    "first_seen": "2026-11-26T08:40:28Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
@@ -701,8 +647,8 @@
    },
    "key": "greenhouse:cobaltio:4141074002",
    "first_seen": "2026-11-26T08:40:28Z",
-   "last_seen": "2026-12-14T14:31:48Z",
-   "last_checked": "2026-12-14T14:31:48Z",
+   "last_seen": "2026-12-15T14:13:27Z",
+   "last_checked": "2026-12-15T14:13:27Z",
    "status": "open",
    "missing_since": null,
    "missing_scans": 0,
