@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T21:20:25Z",
+ "updated": "2026-12-17T06:11:01Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 752.1,
+ "runtime_seconds": 798.3,
  "listed": 10,
  "review": 1,
  "by_kind": {
@@ -70,18 +70,18 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1668,
-   "partial": 184,
-   "complete": 162
+   "failed": 1649,
+   "partial": 201,
+   "complete": 164
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1668,
-  "facet-missing": 332,
-  "capped": 68,
-  "page-failed": 294,
-  "facet-found": 14,
-  "facet-query-failed": 15,
+  "tenant-unavailable": 1649,
+  "facet-missing": 353,
+  "capped": 72,
+  "page-failed": 346,
+  "facet-found": 12,
+  "facet-query-failed": 9,
   "zero-matches": 6
  },
  "error_samples": {
@@ -94,20 +94,20 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 147,
-  "misses": 23,
+  "hits": 151,
+  "misses": 11,
   "entries": 493
  },
  "rejected": {
-  "not-security": 94786,
-  "senior": 74832,
-  "location": 1679,
-  "no-duty-evidence": 220,
-  "full-time": 166,
-  "duties-not-security": 93,
-  "not-part-time": 64,
-  "unchecked-no-description": 14,
-  "full-time-contract": 7,
+  "not-security": 95379,
+  "senior": 74958,
+  "location": 1691,
+  "no-duty-evidence": 223,
+  "full-time": 164,
+  "duties-not-security": 95,
+  "not-part-time": 66,
+  "unchecked-no-description": 10,
+  "full-time-contract": 6,
   "hours-over-limit": 3,
   "florida-ineligible": 1
  },
