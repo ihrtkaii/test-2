@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T13:06:44Z",
+ "updated": "2026-12-18T22:17:51Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 842.2,
+ "runtime_seconds": 873.8,
  "listed": 11,
  "review": 1,
  "by_kind": {
@@ -31,7 +31,7 @@
  },
  "boards": {
   "ashby": {
-   "complete": 878,
+   "complete": 879,
    "failed": 99
   },
   "breezy": {
@@ -59,30 +59,30 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 200,
+   "complete": 202,
    "failed": 9
   },
   "smartrecruiters": {
-   "complete": 307,
+   "complete": 308,
    "partial": 18
   },
   "usajobs": {
    "failed": 1
   },
   "workday": {
-   "failed": 1571,
-   "partial": 254,
-   "complete": 193
+   "failed": 1468,
+   "partial": 294,
+   "complete": 260
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1571,
-  "facet-missing": 425,
-  "capped": 76,
-  "page-failed": 394,
-  "facet-found": 22,
-  "zero-matches": 9,
-  "facet-query-failed": 18
+  "tenant-unavailable": 1468,
+  "facet-missing": 529,
+  "page-failed": 444,
+  "capped": 102,
+  "facet-found": 25,
+  "zero-matches": 10,
+  "facet-query-failed": 13
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,19 +94,19 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 166,
-  "misses": 28,
-  "entries": 502
+  "hits": 153,
+  "misses": 57,
+  "entries": 494
  },
  "rejected": {
-  "not-security": 96991,
-  "senior": 76517,
-  "location": 1811,
-  "no-duty-evidence": 259,
-  "full-time": 154,
-  "duties-not-security": 100,
+  "not-security": 100661,
+  "senior": 78308,
+  "location": 1900,
+  "no-duty-evidence": 271,
+  "full-time": 159,
+  "duties-not-security": 105,
   "not-part-time": 70,
-  "unchecked-no-description": 23,
+  "unchecked-no-description": 28,
   "full-time-contract": 7,
   "hours-over-limit": 3,
   "florida-ineligible": 1
