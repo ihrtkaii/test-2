@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T22:24:09Z",
+ "updated": "2026-12-18T05:42:20Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 871.6,
+ "runtime_seconds": 799.3,
  "listed": 11,
  "review": 1,
  "by_kind": {
@@ -22,12 +22,12 @@
  },
  "lifecycle": {
   "new": 0,
-  "reopened": 1,
+  "reopened": 0,
   "missing": 0,
   "closed": 0,
   "stale": 0,
   "filtered": 0,
-  "archived_count": 1
+  "archived_count": 0
  },
  "boards": {
   "ashby": {
@@ -63,25 +63,25 @@
    "failed": 9
   },
   "smartrecruiters": {
-   "complete": 308,
-   "partial": 17
+   "complete": 307,
+   "partial": 18
   },
   "usajobs": {
    "failed": 1
   },
   "workday": {
-   "failed": 1486,
-   "partial": 308,
-   "complete": 224
+   "failed": 1577,
+   "partial": 248,
+   "complete": 193
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1484,
-  "facet-missing": 503,
-  "page-failed": 538,
-  "capped": 84,
-  "facet-found": 29,
-  "facet-query-failed": 16,
+  "tenant-unavailable": 1577,
+  "facet-missing": 423,
+  "capped": 77,
+  "page-failed": 412,
+  "facet-found": 18,
+  "facet-query-failed": 7,
   "zero-matches": 7
  },
  "error_samples": {
@@ -94,22 +94,21 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 149,
-  "misses": 57,
-  "entries": 501
+  "hits": 148,
+  "misses": 26,
+  "entries": 498
  },
  "rejected": {
-  "not-security": 98421,
-  "senior": 76795,
-  "location": 1752,
-  "no-duty-evidence": 257,
-  "full-time": 159,
-  "duties-not-security": 100,
+  "not-security": 96927,
+  "senior": 75916,
+  "location": 1754,
+  "no-duty-evidence": 248,
+  "full-time": 157,
+  "duties-not-security": 98,
   "not-part-time": 67,
-  "unchecked-no-description": 25,
-  "full-time-contract": 8,
+  "unchecked-no-description": 21,
+  "full-time-contract": 6,
   "hours-over-limit": 3,
-  "summer-only": 1,
   "florida-ineligible": 1
  },
  "alerts": {
