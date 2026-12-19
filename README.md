@@ -10,14 +10,13 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 
 <!-- LIST:START -->
 
-**10 roles on the list**, plus 1 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-19 12:33 UTC
+**9 roles on the list**, plus 1 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-19 21:37 UTC
 
-## Part-Time Internships (2)
+## Part-Time Internships (1)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
 | CCC Intelligent Solutions | Security Intern Spring 2027 | Remote | 20/wk | Confirmed | $20–$43/hr | Check state eligibility | 2026-12-04 | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064) |
-| Associated Bank | 2027 Corporate Intern - IT Audit  (Year-Round) | Remote | — | Possible | $17–$26.71/hr | Hours unverified, Full-time in summer, Unverified | 2026-11-05 | [Apply](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/US-WI-Remote/XMLNAME-2027-Corporate-Intern---IT-Audit---Year-Round-_JR106776-1) |
 
 ## Part-Time Jobs (6)
 
