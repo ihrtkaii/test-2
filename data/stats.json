@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T06:00:47Z",
+ "updated": "2026-12-21T15:47:13Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 850.1,
+ "runtime_seconds": 891.2,
  "listed": 9,
  "review": 1,
  "by_kind": {
@@ -70,18 +70,18 @@
    "failed": 1
   },
   "workday": {
-   "partial": 294,
-   "failed": 1500,
-   "complete": 233
+   "failed": 1424,
+   "partial": 357,
+   "complete": 246
   }
  },
  "workday_outcomes": {
-  "facet-missing": 511,
-  "page-failed": 481,
-  "tenant-unavailable": 1500,
-  "capped": 85,
-  "zero-matches": 12,
-  "facet-found": 16,
+  "tenant-unavailable": 1424,
+  "facet-missing": 582,
+  "page-failed": 567,
+  "capped": 108,
+  "zero-matches": 9,
+  "facet-found": 21,
   "facet-query-failed": 8
  },
  "error_samples": {
@@ -95,20 +95,20 @@
  },
  "cache": {
   "hits": 161,
-  "misses": 32,
-  "entries": 480
+  "misses": 53,
+  "entries": 494
  },
  "rejected": {
-  "not-security": 98223,
-  "senior": 77199,
-  "location": 1754,
-  "no-duty-evidence": 260,
-  "full-time": 155,
-  "duties-not-security": 102,
-  "not-part-time": 71,
-  "unchecked-no-description": 25,
+  "not-security": 101558,
+  "senior": 79796,
+  "location": 1865,
+  "no-duty-evidence": 272,
+  "full-time": 158,
+  "duties-not-security": 104,
+  "not-part-time": 72,
+  "unchecked-no-description": 31,
   "full-time-contract": 7,
-  "hours-over-limit": 3,
+  "hours-over-limit": 4,
   "florida-ineligible": 1
  },
  "alerts": {
