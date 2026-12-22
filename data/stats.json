@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T15:47:13Z",
+ "updated": "2026-12-22T00:55:01Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 891.2,
+ "runtime_seconds": 819.2,
  "listed": 9,
  "review": 1,
  "by_kind": {
@@ -17,21 +17,21 @@
   "unknown": 1
  },
  "by_status": {
-  "open": 9,
-  "stale": 1
+  "open": 8,
+  "stale": 2
  },
  "lifecycle": {
   "new": 0,
   "reopened": 0,
   "missing": 0,
   "closed": 0,
-  "stale": 0,
+  "stale": 1,
   "filtered": 0,
   "archived_count": 0
  },
  "boards": {
   "ashby": {
-   "complete": 880,
+   "complete": 882,
    "failed": 103
   },
   "breezy": {
@@ -70,19 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1424,
-   "partial": 357,
-   "complete": 246
+   "partial": 302,
+   "failed": 1518,
+   "complete": 209
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1424,
-  "facet-missing": 582,
-  "page-failed": 567,
-  "capped": 108,
-  "zero-matches": 9,
-  "facet-found": 21,
-  "facet-query-failed": 8
+  "facet-missing": 498,
+  "page-failed": 504,
+  "tenant-unavailable": 1518,
+  "capped": 80,
+  "facet-found": 13,
+  "facet-query-failed": 8,
+  "zero-matches": 7
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,21 +94,21 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 161,
-  "misses": 53,
-  "entries": 494
+  "hits": 162,
+  "misses": 34,
+  "entries": 498
  },
  "rejected": {
-  "not-security": 101558,
-  "senior": 79796,
-  "location": 1865,
-  "no-duty-evidence": 272,
+  "not-security": 97832,
+  "senior": 76631,
+  "location": 1766,
+  "no-duty-evidence": 252,
   "full-time": 158,
-  "duties-not-security": 104,
-  "not-part-time": 72,
-  "unchecked-no-description": 31,
-  "full-time-contract": 7,
-  "hours-over-limit": 4,
+  "duties-not-security": 98,
+  "not-part-time": 70,
+  "unchecked-no-description": 28,
+  "full-time-contract": 8,
+  "hours-over-limit": 3,
   "florida-ineligible": 1
  },
  "alerts": {
