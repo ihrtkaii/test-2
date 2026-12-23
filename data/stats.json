@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T14:08:49Z",
+ "updated": "2026-12-23T23:17:08Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 842.1,
+ "runtime_seconds": 868.5,
  "listed": 8,
  "review": 1,
  "by_kind": {
@@ -31,7 +31,7 @@
  },
  "boards": {
   "ashby": {
-   "complete": 881,
+   "complete": 885,
    "failed": 104
   },
   "breezy": {
@@ -39,7 +39,7 @@
   },
   "greenhouse": {
    "complete": 1172,
-   "failed": 95
+   "failed": 96
   },
   "jobicy": {
    "partial": 1
@@ -59,30 +59,30 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 202,
+   "complete": 203,
    "failed": 9
   },
   "smartrecruiters": {
-   "complete": 309,
+   "complete": 310,
    "partial": 18
   },
   "usajobs": {
    "failed": 1
   },
   "workday": {
-   "failed": 1551,
-   "partial": 272,
-   "complete": 208
+   "partial": 325,
+   "failed": 1475,
+   "complete": 232
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1551,
-  "facet-missing": 459,
-  "capped": 79,
-  "page-failed": 447,
-  "facet-found": 21,
-  "zero-matches": 8,
-  "facet-query-failed": 13
+  "facet-missing": 534,
+  "page-failed": 534,
+  "tenant-unavailable": 1475,
+  "capped": 96,
+  "zero-matches": 12,
+  "facet-found": 23,
+  "facet-query-failed": 16
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,21 +94,22 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 153,
-  "misses": 32,
-  "entries": 518
+  "hits": 157,
+  "misses": 61,
+  "entries": 535
  },
  "rejected": {
-  "not-security": 97741,
-  "senior": 76084,
-  "location": 1773,
-  "no-duty-evidence": 246,
-  "full-time": 159,
-  "duties-not-security": 94,
-  "not-part-time": 66,
-  "unchecked-no-description": 22,
+  "not-security": 99811,
+  "senior": 77774,
+  "location": 1875,
+  "no-duty-evidence": 271,
+  "full-time": 162,
+  "duties-not-security": 102,
+  "not-part-time": 69,
+  "unchecked-no-description": 32,
   "full-time-contract": 8,
   "hours-over-limit": 2,
+  "summer-only": 1,
   "florida-ineligible": 1
  },
  "alerts": {
