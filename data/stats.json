@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T14:15:22Z",
+ "updated": "2026-12-24T23:12:56Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 945.4,
+ "runtime_seconds": 798.9,
  "listed": 8,
  "review": 1,
  "by_kind": {
@@ -32,13 +32,13 @@
  "boards": {
   "ashby": {
    "complete": 885,
-   "failed": 104
+   "failed": 105
   },
   "breezy": {
    "complete": 23
   },
   "greenhouse": {
-   "complete": 1172,
+   "complete": 1173,
    "failed": 96
   },
   "jobicy": {
@@ -59,7 +59,7 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 203,
+   "complete": 204,
    "failed": 9
   },
   "smartrecruiters": {
@@ -70,19 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "partial": 406,
-   "failed": 1405,
-   "complete": 221
+   "partial": 214,
+   "failed": 1655,
+   "complete": 164
   }
  },
  "workday_outcomes": {
-  "facet-missing": 601,
-  "page-failed": 671,
-  "tenant-unavailable": 1405,
-  "capped": 110,
-  "zero-matches": 9,
-  "facet-found": 26,
-  "facet-query-failed": 19
+  "facet-missing": 369,
+  "page-failed": 375,
+  "tenant-unavailable": 1655,
+  "capped": 68,
+  "zero-matches": 7,
+  "facet-found": 9,
+  "facet-query-failed": 3
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,19 +94,19 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 182,
-  "misses": 40,
-  "entries": 543
+  "hits": 159,
+  "misses": 16,
+  "entries": 534
  },
  "rejected": {
-  "not-security": 102002,
-  "senior": 78867,
-  "location": 1919,
-  "no-duty-evidence": 284,
-  "full-time": 166,
-  "duties-not-security": 102,
-  "not-part-time": 74,
-  "unchecked-no-description": 29,
+  "not-security": 95494,
+  "senior": 74692,
+  "location": 1729,
+  "no-duty-evidence": 232,
+  "full-time": 164,
+  "duties-not-security": 99,
+  "not-part-time": 69,
+  "unchecked-no-description": 12,
   "full-time-contract": 7,
   "hours-over-limit": 2,
   "florida-ineligible": 1
