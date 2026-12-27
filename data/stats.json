@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-26T22:09:21Z",
+ "updated": "2026-12-27T06:04:58Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 842.6,
- "listed": 8,
+ "runtime_seconds": 795.8,
+ "listed": 9,
  "review": 1,
  "by_kind": {
-  "Part-Time Jobs": 5,
+  "Part-Time Jobs": 6,
   "Part-Time Internships": 1,
   "Contract / Freelance": 2
  },
  "by_fit": {
-  "possible": 7,
+  "possible": 8,
   "confirmed": 1,
   "unknown": 1
  },
  "by_status": {
-  "open": 7,
+  "open": 8,
   "stale": 2
  },
  "lifecycle": {
   "new": 0,
-  "reopened": 0,
+  "reopened": 1,
   "missing": 0,
   "closed": 0,
   "stale": 0,
@@ -70,18 +70,18 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1582,
-   "partial": 270,
-   "complete": 223
+   "failed": 1605,
+   "partial": 238,
+   "complete": 232
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1582,
-  "facet-missing": 475,
-  "capped": 89,
-  "page-failed": 451,
-  "zero-matches": 7,
-  "facet-found": 18,
+  "tenant-unavailable": 1605,
+  "facet-missing": 450,
+  "capped": 83,
+  "facet-found": 20,
+  "page-failed": 347,
+  "zero-matches": 10,
   "facet-query-failed": 8
  },
  "error_samples": {
@@ -94,20 +94,20 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 164,
-  "misses": 20,
-  "entries": 547
+  "hits": 163,
+  "misses": 25,
+  "entries": 545
  },
  "rejected": {
-  "not-security": 99313,
-  "senior": 76534,
-  "location": 1757,
-  "no-duty-evidence": 264,
-  "full-time": 166,
-  "duties-not-security": 98,
+  "not-security": 99085,
+  "senior": 76394,
+  "location": 1768,
+  "no-duty-evidence": 265,
+  "full-time": 164,
+  "duties-not-security": 101,
   "not-part-time": 70,
-  "unchecked-no-description": 10,
-  "full-time-contract": 8,
+  "unchecked-no-description": 17,
+  "full-time-contract": 7,
   "hours-over-limit": 2,
   "florida-ineligible": 1
  },
