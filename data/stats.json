@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T06:04:58Z",
+ "updated": "2026-12-27T13:41:33Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 795.8,
+ "runtime_seconds": 907.4,
  "listed": 9,
  "review": 1,
  "by_kind": {
@@ -22,7 +22,7 @@
  },
  "lifecycle": {
   "new": 0,
-  "reopened": 1,
+  "reopened": 0,
   "missing": 0,
   "closed": 0,
   "stale": 0,
@@ -70,19 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "failed": 1605,
-   "partial": 238,
-   "complete": 232
+   "partial": 360,
+   "failed": 1453,
+   "complete": 262
   }
  },
  "workday_outcomes": {
-  "tenant-unavailable": 1605,
-  "facet-missing": 450,
-  "capped": 83,
-  "facet-found": 20,
-  "page-failed": 347,
-  "zero-matches": 10,
-  "facet-query-failed": 8
+  "facet-missing": 604,
+  "page-failed": 574,
+  "tenant-unavailable": 1453,
+  "capped": 113,
+  "zero-matches": 11,
+  "facet-found": 18,
+  "facet-query-failed": 9
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -95,18 +95,18 @@
  },
  "cache": {
   "hits": 163,
-  "misses": 25,
-  "entries": 545
+  "misses": 46,
+  "entries": 551
  },
  "rejected": {
-  "not-security": 99085,
-  "senior": 76394,
-  "location": 1768,
-  "no-duty-evidence": 265,
-  "full-time": 164,
-  "duties-not-security": 101,
-  "not-part-time": 70,
-  "unchecked-no-description": 17,
+  "not-security": 101976,
+  "senior": 78775,
+  "location": 1855,
+  "no-duty-evidence": 285,
+  "full-time": 163,
+  "duties-not-security": 97,
+  "not-part-time": 69,
+  "unchecked-no-description": 35,
   "full-time-contract": 7,
   "hours-over-limit": 2,
   "florida-ineligible": 1
