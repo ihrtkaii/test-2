@@ -10,13 +10,13 @@ how it works, what it skips, and how to run it are in [DEEP_DIVE.md](DEEP_DIVE.m
 
 <!-- LIST:START -->
 
-**9 roles on the list**, plus 1 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-28 22:52 UTC
+**9 roles on the list**, plus 1 worth checking on the [dashboard](https://ihrtkaii.github.io/test-2/) · updated 2026-12-29 07:28 UTC
 
 ## Part-Time Internships (1)
 
 | Company | Role | Where | Hours | Fit | Pay | Check | Posted | Link |
 |---|---|---|---|---|---|---|---|---|
-| CCC Intelligent Solutions | Security Intern Spring 2027 | Remote | 20/wk | Confirmed | $20–$43/hr | Check state eligibility, May be closed | 2026-12-05 | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064) |
+| CCC Intelligent Solutions | Security Intern Spring 2027 | Remote | 20/wk | Confirmed | $20–$43/hr | Check state eligibility, Unverified | 2026-12-05 | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064) |
 
 ## Part-Time Jobs (6)
 
