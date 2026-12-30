@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T06:51:33Z",
+ "updated": "2026-12-30T19:51:19Z",
  "classifier_version": "2.0",
  "scope": "81466cb8386a",
  "closing_allowed": true,
- "runtime_seconds": 842.1,
+ "runtime_seconds": 832.3,
  "listed": 9,
  "review": 1,
  "by_kind": {
@@ -31,11 +31,11 @@
  },
  "boards": {
   "ashby": {
-   "complete": 893,
+   "complete": 894,
    "failed": 105
   },
   "breezy": {
-   "complete": 26
+   "complete": 27
   },
   "greenhouse": {
    "complete": 1179,
@@ -59,7 +59,7 @@
    "complete": 1
   },
   "rippling": {
-   "complete": 214,
+   "complete": 215,
    "failed": 9
   },
   "smartrecruiters": {
@@ -70,19 +70,19 @@
    "failed": 1
   },
   "workday": {
-   "partial": 259,
-   "failed": 1592,
-   "complete": 232
+   "failed": 1481,
+   "partial": 332,
+   "complete": 270
   }
  },
  "workday_outcomes": {
-  "facet-missing": 469,
-  "capped": 87,
-  "tenant-unavailable": 1592,
-  "page-failed": 387,
-  "facet-found": 22,
-  "facet-query-failed": 11,
-  "zero-matches": 8
+  "tenant-unavailable": 1481,
+  "facet-missing": 570,
+  "capped": 98,
+  "page-failed": 502,
+  "facet-found": 32,
+  "facet-query-failed": 19,
+  "zero-matches": 13
  },
  "error_samples": {
   "greenhouse": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status",
@@ -94,22 +94,22 @@
   "usajobs": "skipped: USAJOBS_API_KEY / USAJOBS_EMAIL not set"
  },
  "cache": {
-  "hits": 158,
-  "misses": 52,
-  "entries": 584
+  "hits": 155,
+  "misses": 42,
+  "entries": 586
  },
  "rejected": {
-  "not-security": 99811,
-  "senior": 76703,
-  "location": 1793,
-  "no-duty-evidence": 283,
-  "full-time": 167,
-  "duties-not-security": 99,
-  "not-part-time": 66,
-  "unchecked-no-description": 37,
+  "not-security": 101866,
+  "senior": 78074,
+  "location": 1827,
+  "no-duty-evidence": 294,
+  "full-time": 168,
+  "duties-not-security": 101,
+  "not-part-time": 64,
+  "unchecked-no-description": 27,
   "full-time-contract": 7,
   "hours-over-limit": 2,
-  "summer-only": 1,
+  "summer-only": 2,
   "florida-ineligible": 1
  },
  "alerts": {
